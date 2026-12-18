@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube SmartSkip",
+  "version": "1.0.0",
+  "description": "Lit les passages sélectionnés dans un lien YouTube SmartSkip et copie la transcription horodatée complète.",
+  "minimum_chrome_version": "120",
+  "permissions": ["storage", "clipboardWrite"],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "YouTube SmartSkip",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*", "https://youtube.com/*"],
+    "js": ["links.js", "selection.js", "view.js", "transcript.js", "content.js"],
+    "css": ["timeline.css"],
+    "run_at": "document_start"
+  }]
+}

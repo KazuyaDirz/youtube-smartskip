@@ -1,0 +1,55 @@
+:root {
+  color-scheme: light dark;
+  --background: #f7f8f8;
+  --surface: #fff;
+  --text: #19201e;
+  --muted: #4a5754;
+  --line: #cdd7d3;
+  --accent: #145844;
+  --accent-text: #fff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #161a19;
+    --surface: #202725;
+    --text: #edf3f1;
+    --muted: #bccbc5;
+    --line: #43504b;
+    --accent: #9cebd1;
+    --accent-text: #132a23;
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  width: 335px;
+  padding: 14px;
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 13px/1.45 system-ui, sans-serif;
+}
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+h1 { margin: 0; font-size: 19px; }
+.switch { display: flex; align-items: center; gap: 4px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+.selection, details { padding: 9px 11px; border: 1px solid var(--line); background: var(--surface); border-radius: 9px; }
+.selection { margin-bottom: 8px; }
+#status { margin: 0; }
+ol { padding-left: 22px; max-height: 145px; overflow: auto; margin: 6px 0; }
+details + details { margin-top: 6px; }
+summary { cursor: pointer; }
+form { display: grid; gap: 6px; margin-top: 9px; }
+input[type="text"] { width: 100%; padding: 7px; color: var(--text); background: var(--background); border: 1px solid var(--line); border-radius: 5px; font: inherit; }
+input[type="text"]:disabled { opacity: .55; }
+.setting { display: block; margin-top: 6px; }
+.prompt-field { margin-top: 6px; color: var(--muted); font-size: 12px; }
+.prompt-field input { margin-top: 4px; font-size: 13px; }
+button { font: inherit; border: 0; border-radius: 6px; background: var(--accent); color: var(--accent-text); padding: 6px 9px; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+button[hidden] { display: none; }
+.actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.actions:empty { display: none; }
+#feedback { color: var(--muted); margin: 8px 0 0; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="popup.css">
+  <title>YouTube SmartSkip</title>
+  <script src="links.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>SmartSkip</h1>
+    <label class="switch"><input id="enabled" type="checkbox" disabled> Lecture SmartSkip</label>
+  </header>
+  <section class="selection" aria-label="Sélection de cet onglet">
+    <p id="status" role="status">Recherche de la sélection…</p>
+    <ol id="ranges" hidden></ol>
+    <div class="actions">
+      <button id="copy" type="button" hidden>Copier le lien SmartSkip</button>
+      <button id="copy-transcript" type="button" hidden>Copier la transcription</button>
+    </div>
+  </section>
+  <details>
+    <summary>Importer une sélection</summary>
+    <form id="import">
+      <label for="input">Intervalles, #keep/#skip ou lien Markdown</label>
+      <input id="input" type="text" placeholder="12-35, 04:06-07:56 ou [Lien](https://…)" maxlength="4500" required>
+      <button id="submit" type="submit" disabled>Appliquer à cet onglet</button>
+    </form>
+  </details>
+  <details>
+    <summary>Paramètres</summary>
+    <label class="setting"><input id="copyButtons" type="checkbox" disabled> Boutons de copie sur YouTube</label>
+    <label class="setting"><input id="includePrompt" type="checkbox" disabled> Copier le prompt avec la transcription</label>
+    <label class="setting prompt-field" for="promptText">Texte du prompt
+      <input id="promptText" type="text" placeholder="Analyse avec smartskip" maxlength="500" disabled>
+    </label>
+    <label class="setting"><input id="timeline" type="checkbox" disabled> Repères sur la timeline YouTube</label>
+    <label class="setting"><input id="debug" type="checkbox" disabled> Journaux de débogage</label>
+  </details>
+  <p id="feedback" role="status" hidden></p>
+</body>
+</html>

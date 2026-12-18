@@ -1,0 +1,12 @@
+{
+  "name": "youtube-smartskip",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "dev": "node --watch --watch-path=src scripts/build.mjs",
+    "package": "npm test && npm run build && node scripts/package.mjs"
+  }
+}
