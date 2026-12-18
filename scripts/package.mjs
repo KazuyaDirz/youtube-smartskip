@@ -17,4 +17,4 @@ function archive(name, entries) {
 }
 
 archive('youtube-smartskip-extension.zip', ['-C', dist, ...await readdir(dist), '-C', root, ...docs]);
-archive('youtube-smartskip-projet.zip', ['src', 'scripts', 'test', 'dist', 'package.json', ...docs]);
+archive('youtube-smartskip-projet.zip', ['src', 'scripts', 'test', 'docs', 'dist', 'package.json', ...docs]);

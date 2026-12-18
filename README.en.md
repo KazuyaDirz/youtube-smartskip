@@ -66,6 +66,8 @@ On desktop YouTube `/watch` pages, SmartSkip mounts:
 - a **Copier la transcription** (*Copy transcript*) button inside the expanded video description;
 - a **Copier la transcription** button inside the extension popup.
 
+![SmartSkip quick-copy button next to Like / Dislike](docs/images/copy-button.png)
+
 ### How Extraction Works
 - **Auto-open & auto-close**: if the transcript panel wasn't open yet, clicking the fast action button opens it, waits for YouTube's transcript segments to stabilize, copies the payload, and closes the side panel back so your page layout doesn't shift. *(If YouTube takes longer than 5 seconds and browser transient clipboard activation expires, the button switches to a ready state so a second click copies the prepared text immediately.)*
 - **Rich header**: the copied payload includes your prompt (when enabled), `Titre` (Title), `URL`, `Durée` (Duration), creator `Chapitres` (Chapters, whenever present on the video), followed by the cleaned timestamped transcript.
@@ -73,6 +75,8 @@ On desktop YouTube `/watch` pages, SmartSkip mounts:
 
 ### Settings Reference (Popup & YouTube Profile Menu)
 Settings are stored locally in your browser profile (`chrome.storage.local`) and can be edited either from the extension **popup** or from the **Smartskip** entry inside your **YouTube profile menu** (click your avatar at the top right):
+
+![Smartskip entry inside the YouTube profile menu](docs/images/profile-menu.png)
 
 | UI Label (FR) | English Meaning | Default | Purpose |
 | --- | --- | --- | --- |

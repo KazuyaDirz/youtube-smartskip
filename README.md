@@ -64,6 +64,8 @@ Sur les pages `/watch` de YouTube desktop, SmartSkip ajoute :
 - un bouton **Copier la transcription** dans la description développée ;
 - un bouton **Copier la transcription** dans la popup de l’extension.
 
+![Bouton de copie rapide SmartSkip à droite de J’aime / Je n’aime pas](docs/images/copy-button.png)
+
 ### Fonctionnement de l’extraction
 - **Ouverture et fermeture automatiques** : si la transcription n’était pas ouverte, un clic sur le bouton rapide l’ouvre, attend la stabilisation des segments chargés par YouTube, copie l’ensemble, puis referme le panneau latéral afin de ne pas décaler la mise en page. *(Si YouTube met plus de 5 secondes à répondre et que le navigateur expire l’autorisation temporaire du presse-papiers, le bouton passe à l’état « prêt » et un second clic copie instantanément le texte préparé.)*
 - **En-tête enrichi** : le texte copié regroupe le prompt (si activé), `Titre`, `URL`, `Durée`, la liste des `Chapitres` du créateur lorsqu’elle est présente sur la page, puis la transcription horodatée nettoyée.
@@ -71,6 +73,8 @@ Sur les pages `/watch` de YouTube desktop, SmartSkip ajoute :
 
 ### Les 5 réglages (popup et menu profil YouTube)
 Tous les réglages sont partagés localement dans le profil du navigateur (`chrome.storage.local`) et modifiables depuis la **popup** de l’extension comme depuis l’entrée **Smartskip** ajoutée au **menu du profil YouTube** (clic sur ton avatar en haut à droite) :
+
+![Entrée Smartskip dans le menu du profil YouTube](docs/images/profile-menu.png)
 
 | Réglage | Défaut | Rôle |
 | --- | --- | --- |
